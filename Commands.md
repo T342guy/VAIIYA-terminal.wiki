@@ -42,7 +42,7 @@ here you will be shown all the active commands, the basic code for them, and com
 the `credits` command in VAIIYA Terminal is a basic credits screen! I believe that all contributors, no matter the size, needs to have their work seen and apricated. 
 
 the code for the `credits` command as follows: 
-```
+```python
         elif text == 'credits':
             print("""|""")
             print("""|""")
@@ -67,7 +67,7 @@ The `discord` command is for an easy invite to The VAIIYA Hub!
 it contains a link that will **never** expire! 
 
 the code for the `discord` command as follows: 
-``` 
+```python 
         elif text == 'discord':
             print("""|""")
             print(" the invite link to The VAIIYA Hub and VAIIYA Terminal news!: https://discord.gg/Qt5Je9sFE5 ")
@@ -76,3 +76,88 @@ the code for the `discord` command as follows:
 
 > [!NOTE] 
 > The discord link to The VAIIYA Hub is also now in the README!
+
+
+### Command: `CNS` 
+
+The `CNS` command is a odd one... it really wasn't supposed to be there... and yet it is... wonder who is in the system... 
+
+nevertheless, this command is a bit more complicated! it uses `def`'s for more functions! i will show you the code, and how it will work! 
+
+
+here is a mermaid diagram of what would happen in the program: 
+```mermaid
+flowchart TD
+    CNS_command_sent --> def_CNS_EE_HAKED
+    def_CNS_EE_HAKED --> choose_yes_or_no
+    choose_yes_or_no --> choose_yes
+    choose_yes_or_no --> choose_no
+
+    choose_yes --> ending_message_1
+
+    choose_no --> ending_message_2 
+
+    ending_message_1 --> quit_countdown_and_raise_SystemExit
+    ending_message_2 --> quit_countdown_and_raise_SystemExit
+
+```
+
+Seems kind of confusing? Dont worry! I got more to show! 
+
+Currently, the way this command works is sending the instance into a different definition, or also called a `def`. 
+Thats what `CNS_command_sent` is doing! it is sending the command into another part of the program. you can learn more about `def`'s in the python docs, but not right now. 
+
+now i will give you all the code you've been waiting for! 
+
+here is the command code: 
+```python
+        elif text == 'CNS':
+            print("CNS_VAIIYA_BYPASS_V4.567.EXE EXECUTING....")
+            time.sleep(2)
+            CNS_EE_HAKED()
+```
+
+> [!NOTE] 
+> Remember, that the commands are nested inside `open_terminal()`! View the important note up top if you forgot and want more info! 
+
+and here is the `CNS_EE_HAKED()` `def` code: 
+```python
+def CNS_EE_HAKED():
+    #below is the Y/N prompt for CNS, and the following `result` can be split into a bool and set as True or False
+    result = yes_no_dialog(
+    title='CNS.02.06.01',
+    text='dO yOU wAnT ThE tRUTh?').run()
+    #if the `result` has a bool of True, it will run this part of the code. 
+    if result == True:
+         message_dialog(
+    title='CNS.02.06.01',
+    text='very well then, we will see you soon enough').run()
+         #then after it returns to the main menu and exits the program.
+         print("VAIIYA DEFENDER ENGINE CRITICAL FAILURE!: THE VAIIYA DEFENDER ENGINE HAS FOUND A BREACH AND WILL NOW FORCE QUIT THE PROGRAM")
+         print("""|""")
+         print("THE PROGRAM WILL SHUTDOWN IN:")
+         time.sleep(1)
+         print("3")
+         time.sleep(1)
+         print("2")
+         time.sleep(1)
+         print("1")
+         time.sleep(1)
+         raise SystemExit
+    #if the `result` has a bool of False, then it will run this part of code. and again will return to menu and exit the program. 
+    if result == False:
+         message_dialog(
+    title='CNS.02.06.01',
+    text='how disappointing, that you dont want tHe TrutH. we will see you soon enough').run()
+         print("VAIIYA DEFENDER ENGINE CRITICAL FAILURE!: THE VAIIYA DEFENDER ENGINE HAS FOUND A BREACH AND WILL NOW FORCE QUIT THE PROGRAM")
+         print("""|""")
+         print("THE PROGRAM WILL SHUTDOWN IN:")
+         time.sleep(1)
+         print("3")
+         time.sleep(1)
+         print("2")
+         time.sleep(1)
+         print("1")
+         time.sleep(1)
+         raise SystemExit
+```
