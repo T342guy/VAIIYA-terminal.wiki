@@ -17,4 +17,6 @@ in this wiki, you will see parts of code, different commands, and more!
 
 # Table of contents
 
+### [Home](https://github.com/T342guy/VAIIYA-terminal/wiki) 
 
+### [Commands](https://github.com/T342guy/VAIIYA-terminal/wiki/Commands) 
