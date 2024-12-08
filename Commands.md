@@ -16,7 +16,7 @@ here you will be shown all the active commands, the basic code for them, and com
 > [!NOTE] 
 > I will try to put down the best examples as I can, as these wiki pages are for your fellow VAIIYA helpers! <3 
 
-| command | description | is enabled? ❌/✅|
+| command | description | is enabled? ❌/✅/⚠️|
 | ------------- | ------------- | ------------- |
 | `credits` | Shows the credits to VAIIYA Terminal! <3 |✅|
 | `version` | Shows the version of VAIIYA Terminal, and a few EEs along with it! |✅|
