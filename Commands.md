@@ -21,9 +21,9 @@ here you will be shown all the active commands, the basic code for them, and com
 | `credits` | Shows the credits to VAIIYA Terminal! <3 |✅| None |
 | `version` | Shows the version of VAIIYA Terminal, and a few EEs along with it! |✅| None |
 | `discord` | Gives the user a link to The VAIIYA Hub! | ✅ | None | 
-| `CNS` | Brings the user to a screen the *isn't* supposed to be there (￣y▽,￣)╭ | ✅ | None | 
+| `CNS` | Brings the user to a screen that *isn't* supposed to be there (￣y▽,￣)╭ | ✅ | None | 
 | `walker` | One of the THE FINALS's CMs logins! I don't have the password! (⊙_⊙)？| ⚠️ | The user needs the password to have access to the stuff behind... (´･ω･`)? | 
-| `frostbyte` | Another THE FINALS's CM login, but frost.... go to a doc... stop doin UwU | ⚠️ | Same as the `walker` command | 
+| `frostbyte` | Another THE FINALS's CM login, but frost.... go to a doc... stop doin UwU | ⚠️ | The user also needs the password to have access to the stuff behind | 
 | `DEBUG` | A simple debugging commandline that skips all the other steps. | ❌ | restricted for devs only. | 
 | `commands` | The same ol' commands list! for everything you want to know! | ✅ | None | 
 | `exit` | Well... i think you know what this does (￣y▽,￣)╭  | ✅ | None | 
