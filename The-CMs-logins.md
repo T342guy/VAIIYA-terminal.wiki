@@ -41,13 +41,13 @@ real_passwordhash --> bcrypt_hashcheck
 bcrypt_hashcheck --> does_hash_match? 
 
 
-does_hash_match? --> user_passwordhash_TRUE
-does_hash_match? --> user_passwordhash_FALSE
+does_hash_match? --> user_passwordhash_MATCHES
+does_hash_match? --> user_passwordhash_DOES_NOT_MATCH
 
 
-user_passwordhash_TRUE --> allow_next_code_run
+user_passwordhash_MATCHES --> allow_next_code_run
 
-user_passwordhash_FALSE --> return_to_main
+user_passwordhash_DOES_NOT_MATCH --> return_to_main
 ```
 
 > [!IMPORTANT] 
