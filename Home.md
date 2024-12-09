@@ -20,3 +20,5 @@ in this wiki, you will see parts of code, different commands, and more!
 ### [Home](https://github.com/T342guy/VAIIYA-terminal/wiki) 
 
 ### [Commands](https://github.com/T342guy/VAIIYA-terminal/wiki/Commands) 
+
+### [The CMs logins](https://github.com/T342guy/VAIIYA-terminal/wiki/The-CMs-logins) 
