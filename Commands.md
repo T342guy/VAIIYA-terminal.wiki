@@ -161,3 +161,109 @@ def CNS_EE_HAKED():
          time.sleep(1)
          raise SystemExit
 ```
+I left the notes in there for you all <3 
+
+The rest of the functions in that code are handled by [prompt toolkit](https://python-prompt-toolkit.readthedocs.io/en/master/index.html) 
+
+
+### Command: `walker` 
+
+This command will be talked about more in a different page... soon 
+
+
+### Command: `frostbyte` 
+
+This command will also be handled in a different page! 
+also frost... plz stop with the UwU つ﹏⊂
+
+
+### Command: `DEBUG` 
+
+> [!IMPORTANT] 
+> Remember! that this command **cannot be used in normal releases of VAIIYA terminal! only devs have ability for this command!** 
+
+Ah yes, the `DEBUG` COMMAND! any devs dream to have automatically and not build by hand (^///^)
+The `DEBUG` command is just a very simple commandline that is activated by a `return` value all the way at the bottom of the script 
+
+here is a diagram of the actions in the `DEBUG` command: 
+```mermaid
+flowchart TD
+DEBUG_command_sent --> is_DEBUG_enabled?
+
+
+is_DEBUG_enabled? --> DEBUG_return_true
+is_DEBUG_enabled? --> DEBUG_return_false
+
+
+DEBUG_return_false --> haha_nice_try_message
+haha_nice_try_message --> return_to_main
+
+
+DEBUG_return_true --> DEBUG_commandline
+
+DEBUG_commandline --> command_VRRALSA
+command_VRRALSA --> VRRALSA_commandline 
+
+
+DEBUG_commandline --> command_WALKER
+command_WALKER --> WALKER_commandline 
+
+
+DEBUG_commandline --> command_FROST
+command_FROST --> FROST_commandline
+
+
+DEBUG_commandline --> command_COMMANDS
+command_COMMANDS --> print_DEBUG_commands
+print_DEBUG_commands --> DEBUG_commandline
+
+
+DEBUG_commandline --> command_EXIT
+command_EXIT --> return_to_main
+
+
+DEBUG_commandline --> invalid_command
+invalid_command --> invalid_command_message
+invalid_command_message --> DEBUG_commandline
+```
+
+
+
+here is the code for the `DEBUG` command: 
+```python
+def DEBUG_COMMANDLINE():
+    if DEBUG_ENABLE() == True:
+
+        while True:
+            text = prompt('DEBUG COMMANDLINE >>> ')        
+
+            if text == 'VRRALSA':
+                VRRALSA_startup()
+
+            elif text == 'WALKER':
+                walker_entered()
+
+            elif text == 'FROST':
+                frostbyte_entered()
+
+            elif text == 'COMMANDS':
+                print("commands:")
+                print("VRRALSA")
+                print("WALKER")
+                print("FROST")
+                print("EXIT")
+                
+            elif text == 'EXIT':
+                break
+
+            else:
+                print("use COMMANDS if you forgot")
+    if DEBUG_ENABLE() == False:
+        print("hahaha good try (￣y▽,￣)╭ ")
+```
+
+and here is how I handle settings! 
+```python
+def DEBUG_ENABLE():
+    return True
+```
