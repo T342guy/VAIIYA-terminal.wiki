@@ -169,13 +169,13 @@ The rest of the functions in that code are handled by [prompt toolkit](https://p
 ### Command: `walker` 
 
 This command will be talked about more in a different page... soon 
-
+[The CMs logins](https://github.com/T342guy/VAIIYA-terminal/wiki/The-CMs-logins)
 
 ### Command: `frostbyte` 
 
 This command will also be handled in a different page! 
 also frost... plz stop with the UwU つ﹏⊂
-
+[The CMs logins](https://github.com/T342guy/VAIIYA-terminal/wiki/The-CMs-logins)
 
 ### Command: `DEBUG` 
 
