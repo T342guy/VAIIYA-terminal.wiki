@@ -6,7 +6,7 @@ Hello again fellow VAIIYA Trustees and THE FINALS contestants! Welcome to the VA
 here is where you can get info on VAIIYA Terminal! but beware, there are a bit of spoilers in this wiki! 
 
 > [!WARNING]
-> this wiki is currently Work in progress! and has no content yet. Thank you for understanding. 
+> this wiki is currently Work in progress! and all pages are still being added/edited! 
 
 # Introduction to VAIIYA Terminal! 
 
